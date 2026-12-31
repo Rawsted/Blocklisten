@@ -1,0 +1,60 @@
+! AFD-Blockliste für AdGuard DNS
+! Aktualisiert am: 2026-12-31
+! Zweck: Diese Liste blockiert Domains, die in direkter Verbindung mit der Partei „Alternative für Deutschland (AfD)“ stehen.
+! Ziel: Informationskontrolle, Kinderschutz, politische Filterung, Netzsperren nach individuellem Bedarf
+! Format: Kompatibel mit AdGuard Home und anderen DNS-basierten Blockern (AdGuard DNS Syntax)
+! Quelle: Öffentlich zugängliche AfD-nahe Webseiten & Domains
+
+! --- Bundespartei, Bundestag & Europa ---
+||afd.de^
+||alternativefuerdeutschland.de^
+||alternativefürdeutschland.de^
+||xn--alternativefrdeutschland-ptc.de^
+||afdbundestag.de^
+||afd-fraktion.de^
+||afd-fraktion.bundestag.de^
+||afdkompakt.de^
+||afd-bund.de^
+||afd-europa.de^
+||afdfanshop.de^
+
+! --- Landesverbände ---
+||afd-bw.de^
+||afdbayern.de^
+||afd-bayern.de^
+||afd.berlin^
+||afd-brandenburg.de^
+||afd-bremen.de^
+||afd-hamburg.de^
+||afd-hessen.de^
+||afd-mv.de^
+||afd-niedersachsen.de^
+||afd-nrw.de^
+||afd-rlp.de^
+||afd-saarland.de^
+||afd-sachsen.de^
+||afd-sachsenanhalt.de^
+||afd-sh.de^
+||afd-thueringen.de^
+
+! --- Landtagsfraktionen ---
+||afd-fraktion.berlin^
+||afd-fraktion.nrw^
+||afd-fraktion-bayern.de^
+||afd-fraktion-bw.de^
+||afd-fraktion-brandenburg.de^
+||afd-fraktion-bremen.de^
+||afd-fraktion-hamburg.de^
+||afd-fraktion-hessen.de^
+||afd-fraktion-mv.de^
+||afd-fraktion-nds.de^
+||afd-fraktion-rlp.de^
+||afd-fraktion-saarland.de^
+||afd-fraktion-sachsen.de^
+||afd-fraktion-lsa.de^
+||afd-fraktion-thueringen.de^
+
+! --- Jugendorganisation & Stiftung ---
+||jungealternative.de^
+||junge-alternative.de^
+||erasmus-stiftung.de^
