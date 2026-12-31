@@ -1,0 +1,73 @@
+! Anti-Schwurbler-Blockliste für AdGuard DNS
+! Erstellt am: 2026-12-31
+! Zweck: Blockiert bekannte deutschsprachige Desinformations-, Verschwörungs- und Pseudowissenschafts-Portale
+! Format: Kompatibel mit AdGuard Home und anderen DNS-basierten Blockern (AdGuard DNS Syntax)
+! Hinweis: ||domain.tld^ blockiert automatisch auch www. und alle Subdomains.
+
+! --- Aus deiner NewsGuard-Auswertung ---
+||de.rt.com^
+||rtde.life^
+||rtde.me^
+||rtde.site^
+||epochtimes.de^
+||reitschuster.de^
+||achgut.com^
+||achgut.de^
+||pi-news.net^
+||pi-news.de^
+||freiewelt.net^
+||zuerst.de^
+||wochenblick.at^
+||unzensuriert.at^
+||report24.news^
+
+! --- Weitere bekannte Desinformations- & Rechtsaußen-Portale ---
+||auf1.tv^
+||auf1.info^
+||nius.de^
+||apollo-news.net^
+||compact-online.de^
+||jungefreiheit.de^
+||tichyseinblick.de^
+||jouwatch.com^
+||journalistenwatch.com^
+||politikstube.com^
+||anonymousnews.ru^
+||anonymousnews.org^
+||uncutnews.ch^
+||legitim.ch^
+||transition-news.org^
+||corona-transition.org^
+||tkp.at^
+||exxpress.at^
+||info-direkt.eu^
+||halle-leaks.de^
+||anti-spiegel.ru^
+||kenfm.de^
+||apolut.net^
+||rubikon.news^
+||manova.news^
+||multipolar-magazin.de^
+||nachdenkseiten.de^
+||kla.tv^
+||klagemauer.tv^
+||sputniknews.com^
+||snanews.de^
+
+! --- Esoterik-, Reichsbürger- & Verschwörungs-Blogs ---
+||kopp-verlag.de^
+||kopp-report.de^
+||pravda-tv.com^
+||transinformation.net^
+||quer-denken.tv^
+||bewusst.tv^
+||connectiv.events^
+||nexus-magazin.de^
+||wissenschaft3000.wordpress.com^
+
+! --- Medizinische Fehlinformation / Impfgegner ---
+||zentrum-der-gesundheit.de^
+||impfkritik.de^
+||impfschaden.info^
+||aegis.ch^
+||individuelle-impfentscheidung.de^
