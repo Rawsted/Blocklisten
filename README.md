@@ -4,8 +4,8 @@ Kuratierte Filterlisten im AdGuard-Syntax-Format (`||domain.tld^`) für **AdGuar
 
 ## Enthaltene Listen
 * **`blocklist_afd.txt`** – Offizielle und parteinahe Domains der AfD (Bund, Länder, Fraktionen, Umfeld)
-* **`blocklist_springer.txt`** – Bereinigte Axel-Springer-Liste (Basis-Idee: [autinerd/anti-axelspringer-hosts](https://github.com/autinerd/anti-axelspringer-hosts))
-* **`blocklist_schwurbler.txt`** – Bekannte deutschsprachige Desinformations-, Verschwörungs- und Pseudowissenschafts-Portale
+* **`blocklist_axelspringer.txt`** – Bereinigte Axel-Springer-Liste (Basis-Idee: [autinerd/anti-axelspringer-hosts](https://github.com/autinerd/anti-axelspringer-hosts))
+* **`blocklist_desinformation.txt`** – Bekannte deutschsprachige Desinformations-, Verschwörungs- und Pseudowissenschafts-Portale
 
 ## Hinweis & Selbstbestimmung
 Dies sind meine **privaten Blocklisten**, die ich lediglich öffentlich teile. Die Nutzung erfolgt komplett **auf eigene Gefahr** – es gibt keinen Anspruch auf Vollständigkeit, Fehlerfreiheit oder Verfügbarkeit.
